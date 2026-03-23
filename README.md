@@ -55,7 +55,7 @@ N-Queens-SAT-Solver/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/N-Queens-SAT-Solver.git
+git clone https://github.com/MariaStoica23/N-Queens-SAT-Solver.git
 ```
 2. Open `N-Queens.sln` in Visual Studio 2022
 3. Set the build configuration to **Debug x64** or **Release x64**
